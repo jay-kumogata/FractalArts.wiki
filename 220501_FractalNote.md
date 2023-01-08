@@ -79,6 +79,28 @@ Pyxel 1.7.0を利用しています．
 - [1] 近藤滋: いきもののカタチ　続・波紋と螺旋とフィボナッチ 多彩なデザインを創り出すシンプルな法則, 学研出版 (2021/09/30).
 - [2] 三村 昌泰: パターン形成とダイナミクス, 東京大学出版会 (2006/2/28).
 
+### 2023-01-06
+
+この前，科博のディスカバリトークで，お話を聞いた時に研究員の方が言っていたBZ反応について，少し調べてみました．
+Processingでの実装[3]を，Pythonに移植しようかなと考えています．
+
+BZ反応は，薬品を混ぜることで現実世界に現れるらしいのです．
+が，2009年に「結構簡単な数理モデルで再現できます」という論文[2]が発行されています．
+その数理モデルをProcessingで実装している模様です．
+簡単に説明すると，A，B，Cという薬品があった時に，
+
+	A + B → 2A
+	B + C → 2B
+	C + A → 2C
+
+という反応をモデル化するだけでよいとのことです．
+
+参考文献
+
+- [1] STInverSpinel, [BZ反応のシミュレーション](https://qiita.com/STInverSpinel/items/a7dcfbde0a08063f4d41)
+- [2] A. Turner: [A simple model of the Belousov-Zhabotinsky reaction from first principles](https://discovery.ucl.ac.uk/id/eprint/17241/1/17241.pdf), 2009. 
+- [3] A. Turner: [BZ reaction by Alasdair Turner OpenProcessing](https://openprocessing.org/sketch/1263)
+
 以上
 
 
