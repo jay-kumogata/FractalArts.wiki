@@ -97,7 +97,7 @@ BZ反応は，薬品を混ぜることで現実世界に現れるらしいので
 
 参考文献
 
-- [1] STInverSpinel, [BZ反応のシミュレーション](https://qiita.com/STInverSpinel/items/a7dcfbde0a08063f4d41)
+- [1] STInverSpinel: [BZ反応のシミュレーション](https://qiita.com/STInverSpinel/items/a7dcfbde0a08063f4d41)
 - [2] A. Turner: [A simple model of the Belousov-Zhabotinsky reaction from first principles](https://discovery.ucl.ac.uk/id/eprint/17241/1/17241.pdf), 2009. 
 - [3] A. Turner: [BZ reaction by Alasdair Turner OpenProcessing](https://openprocessing.org/sketch/1263)
 
