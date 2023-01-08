@@ -115,6 +115,16 @@ BZ反応は，薬品を混ぜることで現実世界に現れるらしいので
 - [2] A. Turner: [A simple model of the Belousov-Zhabotinsky reaction from first principles](https://discovery.ucl.ac.uk/id/eprint/17241/1/17241.pdf), 2009. 
 - [3] A. Turner: [BZ reaction by Alasdair Turner OpenProcessing](https://openprocessing.org/sketch/1263)
 
+### 2023-01-08
+
+国立科学博物館のディスカバリートークで紹介されたベロウソフ・ジャボチンスキー反応について，Processing実装[3]を発見したので，Pyxel/Pythonに移植してみました．α=1.2，β=γ=1.0での結果です．一旦模様が消えて，円形の模様が現れる様子が分かります．
+
+![](https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/bzr/screenshots/bzr01.gif)
+
+さらに時間が経過すると，模様が安定する様子が分かります．一旦安定すると同じ模様が現れますが，現実のBZ反応では，薬品が消費されて反応は停止するそうです．なお，反応パラメータα，β，γについては，Qiitaの記事[1]を参考にさせていただきました．
+
+![](https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/bzr/screenshots/bzr02.gif)
+
 以上
 
 
