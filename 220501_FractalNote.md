@@ -125,6 +125,14 @@ BZ反応は，薬品を混ぜることで現実世界に現れるらしいので
 
 ![](https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/bzr/screenshots/bzr02.gif)
 
+### 2023-01-09
+
+BZ反応について，茨城県の女子高生が書いた論文が，米国の物理化学学会の論文誌に掲載されたそうです．
+10年以上前の[記事](https://www.chem-station.com/blog/2011/11/post-314.html)ですが，茨城県の女子高生恐るべしです．
+さらに時間を経過させても，同じ模様しか現れません．
+
+![](https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/bzr/screenshots/bzr03.gif)
+
 以上
 
 
