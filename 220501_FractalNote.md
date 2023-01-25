@@ -139,6 +139,12 @@ BZ反応について，茨城県の女子高生が書いた論文が，米国の
 
 <img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/ising/screenshots/ising01.gif" width="200">
 
+### 2023-01-25
+
+イジングモデルの続きです．時間が経過して，紺色(スピン: -1)と橙色(スピン: 1)の領域に分離していく様子が分かります．量子アニーリングについては，加州のD-WAVE社が有名ですが，国内企業(例: 東芝の[シミュレーテッド分岐マシン](https://www.jstage.jst.go.jp/article/vss/63/3/63_20180508/_pdf)等)も研究開発は続けているようです．
+
+<img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/ising/screenshots/ising02.gif" width="200">
+
 以上
 
 
