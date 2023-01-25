@@ -133,6 +133,12 @@ BZ反応について，茨城県の女子高生が書いた論文が，米国の
 
 ![](https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/bzr/screenshots/bzr03.gif)
 
+### 2023-01-24
+
+量子アニーリングには欠かせないイジングモデルをピクセルアートにしてみました．2値だと地味なので，4近傍の値と同じセル数を利用して，9値で表現しています．最初は，まだ混沌とした状態です．「おいも貴婦人ブログ」さんの[記事](https://oimokihujin.hatenablog.com/entry/2015/10/30/180435)を参考にしました．
+
+<img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/ising/screenshots/ising01.gif" width="200">
+
 以上
 
 
