@@ -1,1 +1,1 @@
-Welcome to the LifeMathematics wiki!
+Welcome to the FractalArtworks wiki!
