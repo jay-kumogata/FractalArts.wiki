@@ -152,4 +152,10 @@ BZ反応について，茨城県の女子高生が書いた論文が，米国の
 
 <img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/ising/screenshots/ising02.gif" width="200">
 
+### 2023-01-28
+
+イジングモデルの続きです．紺色(スピン: -1)と橙色(スピン: 1)の領域に完全に分離されています．近傍では，ほぼスピンが揃った状態になります．
+
+<img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/ising/screenshots/ising03.gif" width="200">
+
 以上
