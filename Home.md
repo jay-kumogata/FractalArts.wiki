@@ -1,1 +1,1 @@
-Welcome to the FractalArtworks wiki!
+Welcome to the FractalArts wiki!
