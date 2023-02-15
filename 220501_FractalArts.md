@@ -158,4 +158,18 @@ BZ反応について，茨城県の女子高生が書いた論文が，米国の
 
 <img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/ising/screenshots/ising03.gif" width="200">
 
+### 2023-02-11
+
+昔書いたソースリストを整理していたら，コッホ曲線を描く[C言語プログラム](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/koch/koch.c)が出てきました．
+動きがよく分からないので，Pythonで書き書き直してみることにします．
+
+### 2023-02-12
+
+C言語プログラムの方は，よく分かりませんでした．
+Pyxelライブラリで表示してみました．
+いわゆるコッホ曲線です．
+morikomorou’s blogの[記事](https://mori-memo.hateblo.jp/entry/2022/02/05/172505)を参考にさせていただきました．
+
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/koch/screenshots/koch01.gif" width="200">
+
 以上
