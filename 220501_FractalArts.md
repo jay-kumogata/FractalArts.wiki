@@ -8,7 +8,7 @@ Alan Turingという数学者がいます．
 とある偏微分方程式を数値的に解くと，自然界で見られる模様が現れるというものです(産業的な応用は現時点では不明です)．
 [Python実装](https://ipython-books.github.io/124-simulating-a-partial-differential-equation-reaction-diffusion-systems-and-turing-patterns/)があるので，練習も兼ねて，Pyxelで表示させてみました．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/turing/screenshots/turing01.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/turing/screenshots/turing01.gif)
 
 最初はランダムな状態から開始されています．
 時間が経過していくと，島ができてくるのが分かります．
@@ -22,8 +22,8 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 
 ### 2022-05-02
 
-[Github Wiki](https://github.com/jay-kumogata/RetroGames/wiki/220217_PyxelNote)の方にも転載しました．
-また，[ソースコード](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/turing)も上げました．
+[Github Wiki](https://github.com/jay-kumogata/FractalArts/wiki/220217_PyxelNote)の方にも転載しました．
+また，[ソースコード](https://github.com/jay-kumogata/FractalArts/tree/main/pyxel/turing)も上げました．
 一連のtweetsは，絵的には美しくないので，しばらくしたら削除すると思います(ナウシカのセリフではありませんが)．
 
 ### 2022-08-16
@@ -32,8 +32,8 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 その時には，「FitzHugh-Nagumoモデル」を利用したのですが，「Gray-Scottモデル」という方程式系のデモも作ってみました．
 デモの途中で，「ミャクミャク様」のようなパターンも現れます．少し気持ちが悪いです．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/grayscott/screenshots/grayscott_spots01.gif" width="256">
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/grayscott/screenshots/grayscott_spots02.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_spots01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_spots02.gif" width="256">
 
 なお，書籍「作って動かすALife - 実装を通した人工生命モデル理論入門」の[サンプルコード](https://github.com/alifelab/alife_book_src/tree/master/chap02)を参考にさせていただきました．
 
@@ -43,20 +43,20 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 初期条件でバクテリアVと餌Uを配置して，時間経過でバクテリアVがどう増えてくかと考えると分かりやすいかも（本当かな）．
 これは「さまよえる泡（Wandering Bubbles）」という名称みたいです．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules01.gif" width="256">
 
 ### 2022-08-27
 
 今週も「Gray-Scottモデル」で少し遊んでました．天気予報の降水量のヒートマップを参考にして，少しパレットを変更してみました．与える初期条件も，縞模様（stripe）という名称のものに変更しています．脳味噌みたいなパターンが現れて，これはこれで気持ちが悪いです．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/grayscott/screenshots/grayscott_stripe01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_stripe01.gif" width="256">
 
 ### 2022-09-03
 
 「Gray-Scottモデル」に与える初期条件を変えると，現れるパターンも変わってきます．これは「波模様（waves）」という名称みたいです．
 マンデルブロも作ったのですが，動きがなくて面白味がないです．
 
-<img src="https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/grayscott/screenshots/grayscott_waves01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_waves01.gif" width="256">
 
 ### 2022-09-11
 
@@ -65,7 +65,7 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 大昔に博物館で観たCGデモをイメージしてみましたが，少し違う気がします．
 Pyxel 1.7.0を利用しています．
 
-![](https://github.com/jay-kumogata/RetroGames/blob/main/pyxel/mandelbrot/screenshots/mandelbrot01.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot01.gif)
 
 ### 2022-12-04
 
@@ -123,7 +123,7 @@ BZ反応は，薬品を混ぜることで現実世界に現れるらしいので
 
 さらに時間が経過すると，模様が安定する様子が分かります．一旦安定すると同じ模様が現れますが，現実のBZ反応では，薬品が消費されて反応は停止するそうです．なお，反応パラメータα，β，γについては，Qiitaの記事[1]を参考にさせていただきました．
 
-![](https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/bzr/screenshots/bzr02.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/bzr/screenshots/bzr02.gif)
 
 ### 2023-01-09
 
@@ -131,7 +131,7 @@ BZ反応について，茨城県の女子高生が書いた論文が，米国の
 10年以上前の[記事](https://www.chem-station.com/blog/2011/11/post-314.html)ですが，茨城県の女子高生恐るべしです．
 さらに時間を経過させても，同じ模様しか現れません．
 
-![](https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/bzr/screenshots/bzr03.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/bzr/screenshots/bzr03.gif)
 
 ### 2023-01-20
 
@@ -144,19 +144,19 @@ BZ反応について，茨城県の女子高生が書いた論文が，米国の
 
 量子アニーリングには欠かせないイジングモデルをピクセルアートにしてみました．2値だと地味なので，4近傍の値と同じセル数を利用して，9値で表現しています．最初は，まだ混沌とした状態です．「おいも貴婦人ブログ」さんの[記事](https://oimokihujin.hatenablog.com/entry/2015/10/30/180435)を参考にしました．
 
-<img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/ising/screenshots/ising01.gif" width="200">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/ising/screenshots/ising01.gif" width="200">
 
 ### 2023-01-25
 
 イジングモデルの続きです．時間が経過して，紺色(スピン: -1)と橙色(スピン: 1)の領域に分離していく様子が分かります．量子アニーリングについては，加州のD-WAVE社が有名ですが，国内企業(例: 東芝の[シミュレーテッド分岐マシン](https://www.jstage.jst.go.jp/article/vss/63/3/63_20180508/_pdf)等)も研究開発は続けているようです．
 
-<img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/ising/screenshots/ising02.gif" width="200">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/ising/screenshots/ising02.gif" width="200">
 
 ### 2023-01-28
 
 イジングモデルの続きです．さらに時間が経過して，紺色(スピン: -1)と橙色(スピン: 1)の領域に完全に分離されています．各セルの近傍では，ほぼスピンが揃った状態です．
 
-<img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/ising/screenshots/ising03.gif" width="200">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/ising/screenshots/ising03.gif" width="200">
 
 ### 2023-02-11
 
