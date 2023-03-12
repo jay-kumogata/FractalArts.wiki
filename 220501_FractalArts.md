@@ -172,4 +172,13 @@ morikomorou’s blogの[記事](https://mori-memo.hateblo.jp/entry/2022/02/05/17
 
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/koch/screenshots/koch01.gif" width="200">
 
+### 2023-03-12
+
+『昔のフォルダを整理していたら』シリーズの第3弾です．
+グモウスキー・ミラ写像を描くCソースが出てきたので，Pythonで書き直して，Pyxelで表示させてみました．
+金平糖をイメージした色使いにしてみました．
+色には数学的な意味はありません．
+
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mira/screenshots/mira01.gif" width="200">
+
 以上
