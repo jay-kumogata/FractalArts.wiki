@@ -181,4 +181,13 @@ morikomorou’s blogの[記事](https://mori-memo.hateblo.jp/entry/2022/02/05/17
 
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mira/screenshots/mira01.gif" width="200">
 
+### 2023-04-07
+
+『昔のフォルダを整理していたら』シリーズの第5弾です．
+SkyBerron氏の[Altered Toroid](https://twitter.com/SkyBerron/status/1588293399026843654)をPyxelに写経してみました．
+PICO-8とLuaについて，私の知識が不足しており，別物になってしまいました．
+お蔵入りしていたのですが，これはこれで面白いので，公開しました．
+
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/toroid/screenshots/toroid01.gif" width="200">
+
 以上
