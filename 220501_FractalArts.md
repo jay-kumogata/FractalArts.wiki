@@ -1,4 +1,4 @@
-## フラクタル芸術
+## フラクタル芸術作品
 
 ### 2022-05-01
 
@@ -189,5 +189,10 @@ PICO-8とLuaについて，私の知識が不足しており，別物になっ�
 お蔵入りしていたのですが，これはこれで面白いので公開します．
 
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/toroid/screenshots/toroid01.gif" width="200">
+
+### 2023-04-08
+
+オリジナルのAltered Toroidの[リンク](https://twitter.com/SkyBerron/status/1588293399026843654)🔗を記します．
+また，Pyxelで動くAltered Toroid🖼️の[ソースリスト](https://github.com/jay-kumogata/FractalArts/tree/main/pyxel/toroid)🧑‍💻も公開しました．
 
 以上
