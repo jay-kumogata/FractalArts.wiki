@@ -201,4 +201,11 @@ PICO-8とLuaについて，私の知識が不足しており，別物になっ�
 
 そう考えると，数式でアートが作れるというのも，数式でシミュレーション（もしくは，単なる模様）が作れるだけなのです．それを美しい芸術と認識するのは我々ということです．何を芸術と思うか，何を遊びと考えるかを，他のホモ・ルーデンスと共有できれば，それらは芸術や遊びとして成立するということです．「数式で遊びが作れるか．」という奇妙な問いについて，少し考えてみました．
 
+### 2023-04-11
+
+SkyBerron氏の[Lorenz system](https://twitter.com/SkyBerron/status/1586638426887098371)をPyxelに写経してみました．
+有名なローレンツアトラクタです．
+
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/lorenz/screenshots/lorenz01.gif" width="200">
+
 以上
