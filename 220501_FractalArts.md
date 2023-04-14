@@ -215,9 +215,9 @@ SkyBerron氏の[Lorenz system](https://twitter.com/SkyBerron/status/158663842688
 ローレンツアトラクタは，ローレンツ方程式という常微分方程式の解として与えらえます．
 ローレンツ方程式を次に示します．
 
-$\dot{x} = p(y - x)$<br>
-$\dot{y} = x(r - z) - y$<br>
-$\dot{z} = -bz + xy$<br>
+$\dfrac{dx}{dt} = p(y - x)$<br>
+$\dfrac{dy}{dt} = x(r - z) - y$<br>
+$\dfrac{dz}{dt} = -bz + xy$<br>
 $where \ p = 10, r = 28, b = 8/3$<br>
 
 ### 2023-04-13
