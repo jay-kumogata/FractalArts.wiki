@@ -265,4 +265,11 @@ $y' = y$<br>
 	    z += -dt * b * z + dt * x * y
 	    pset( x * cos(th) - z * sin(th), y)
 
+### 2023-04-18
+
+SkyBerron氏の[Looking inside the singularity](https://twitter.com/SkyBerron/status/1583329400598077440)をPyxelに写経してみました．
+特異点(Singularity)の内部を覗いた様子とのこと．ウルトラセブンのオープニングではないようです．
+
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/singularity/screenshots/singularity01.gif" width="256">
+
 以上
