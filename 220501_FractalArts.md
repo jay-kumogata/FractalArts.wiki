@@ -181,18 +181,19 @@ morikomorou’s blogの[記事](https://mori-memo.hateblo.jp/entry/2022/02/05/17
 
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mira/screenshots/mira01.gif" width="256">
 
+### 2023-04-05
+
+リポジトリ名は，[フラクタルアーツ(Fractal Arts)](https://github.com/jay-kumogata/FractalArts)にしました．
+本当は，Art（芸術）が正しいことは理解していたんですが，Arts（技法）の方が語感がいいかなと変更しました．
+Game Artsに似ているのと，Artworksの省略という理由もあります．
+YouTubeでウェザーニュースを見ていて，「[ジェネレーティブアート（Generative Art）](https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%96%E3%82%A2%E3%83%BC%E3%83%88)」という分野があることを知りました．
+お天気解説をされている方が，趣味にしているそうです．
+そういった意味では，リポジトリ名は，ジェネレーティブアーツ（Generative Arts）の方がふさわしいのかも知れません．
+
 ### 2023-04-06
 
-昨日お天気のYouTubeを見ていて，自分のやっていることに名前があることを知りました．
-「[ジェネレーティブアート（Generative Art）](https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%96%E3%82%A2%E3%83%BC%E3%83%88)」というらしいです．
-お天気解説の人が趣味にしていると言っていました．
-
-リポジトリ名は，[フラクタルアーツ（Fractal Arts）](https://github.com/jay-kumogata/FractalArts)にしたのですが，ジェネレーティブ（Generative）の方が一般的かもしれません．
-Art（芸術）が正しいことは理解していたんですが，Arts（技法）の方が語感がいいかなと変更しました．
-Game Artsに似ているので，Artworksの省略ということで，Fractal Artsにしました．
-
 自分には芸術の才能はないのですが，憧憬はあるのでしょう．
-その憧憬を数学や理科で解決する手段が，エミュレーション🎮であったり，ジェネリティブアート🎨であったりするのかもしれません．
+その憧憬を数学や理科で解決する手段が，エミュレーション🎮であったり，ジェネリティブアート🎨なのだと考えています．
 
 ### 2023-04-07
 
