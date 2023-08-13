@@ -186,9 +186,9 @@ morikomorou’s blogの[記事](https://mori-memo.hateblo.jp/entry/2022/02/05/17
 リポジトリ名は，[フラクタルアーツ(Fractal Arts)](https://github.com/jay-kumogata/FractalArts)にしました．
 本当は，Art（芸術）が正しいことは理解していたんですが，Arts（技法）の方が語感がいいかなと変更しました．
 Game Artsに似ているのと，Artworksの省略という理由もあります．
-YouTubeでウェザーニュースを見ていて，「[ジェネレーティブアート（Generative Art）](https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%96%E3%82%A2%E3%83%BC%E3%83%88)」という分野があることを知りました．
+YouTubeでウェザーニュースを見ていて，「[ジェネレーティブアート(Generative Art)](https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%96%E3%82%A2%E3%83%BC%E3%83%88)」という分野があることを知りました．
 お天気解説をされている方が，趣味にしているそうです．
-そういった意味では，リポジトリ名は，ジェネレーティブアーツ（Generative Arts）の方がふさわしいのかも知れません．
+そういった意味では，リポジトリ名は，ジェネレーティブアーツ(Generative Arts)の方がふさわしいのかも知れません．
 
 ### 2023-04-06
 
