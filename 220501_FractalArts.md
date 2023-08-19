@@ -288,7 +288,7 @@ SkyBerron氏の[Looking inside the singularity](https://twitter.com/SkyBerron/st
 
 ### 2023-08-19
 
-パレットの値を乱数で都度都度決めたら，カラフルなピクセルアートができるのではないかというアイディを考案しました．
+パレットの値を乱数で決めたら，都度都度カラフルなピクセルアートができるのではないかというアイディアを考案しました．
 過去に紹介した「Gray-Scottモデル」の「さまよえる泡（wandering bubbles）」に実装していました．
 ただ，さほど印象が変わらないことが判明しました．
 
@@ -298,6 +298,5 @@ SkyBerron氏の[Looking inside the singularity](https://twitter.com/SkyBerron/st
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules05.gif" width="256">
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules06.gif" width="256">
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules07.gif" width="256">
-
 
 以上
