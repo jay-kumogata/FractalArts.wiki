@@ -299,4 +299,11 @@ SkyBerron氏の[Looking inside the singularity](https://twitter.com/SkyBerron/st
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules06.gif" width="256">
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules07.gif" width="256">
 
+### 2023-09-02
+
+以前作成した「マンデルブロ集合」を改良してみました．ズームインとズームアウトに加えて，上下左右に移動できるようにしました．
+また，解像度を64x64ピクセルに下げることで，スムーズに移動できるようにしています．
+
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot02.gif" width="128">
+
 以上
