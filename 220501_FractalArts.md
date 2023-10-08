@@ -299,6 +299,13 @@ SkyBerron氏の[Looking inside the singularity](https://twitter.com/SkyBerron/st
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules06.gif" width="256">
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules07.gif" width="256">
 
+### 2023-08-27
+
+結構有名なマンデルブロ集合です．
+Hiroyuki Inou氏の「[マンデルブロート集合とさまざまなジュリア集合](https://www.math.kyoto-u.ac.jp/~inou/opencampus/mandelbrot.pdf)」を参考にしました．
+
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot03.png" width="256">
+
 ### 2023-09-02
 
 以前作成した「マンデルブロ集合」を改良してみました．ズームインとズームアウトに加えて，上下左右に移動できるようにしました．
