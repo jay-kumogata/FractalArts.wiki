@@ -311,6 +311,14 @@ Hiroyuki Inou氏の「[マンデルブロート集合とさまざまなジュリ
 以前作成した「マンデルブロ集合」を改良してみました．ズームインとズームアウトに加えて，上下左右に移動できるようにしました．
 また，解像度を64x64ピクセルに下げることで，スムーズに移動できるようにしています．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot02.gif" width="256">
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot02.gif)
+
+### 2023-11-10
+
+GameBoy風に，「Gray-Scottモデル」の「さまよえる泡(Wondering Bubble)」を描いてみました．
+144x144ピクセルx4色です．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules08.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules09.gif)
 
 以上
