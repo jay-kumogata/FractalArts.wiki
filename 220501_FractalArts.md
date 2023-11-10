@@ -316,7 +316,7 @@ Hiroyuki Inou氏の「[マンデルブロート集合とさまざまなジュリ
 ### 2023-11-10
 
 GameBoy風に，「Gray-Scottモデル」の「さまよえる泡(Wondering Bubble)」を描いてみました．
-144x144ピクセルx4色です．
+144x144ピクセル，4色縛りにしてみました．
 
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules08.gif)
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules09.gif)
