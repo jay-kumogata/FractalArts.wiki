@@ -311,6 +311,6 @@ Hiroyuki Inou氏の「[マンデルブロート集合とさまざまなジュリ
 以前作成した「マンデルブロ集合」を改良してみました．ズームインとズームアウトに加えて，上下左右に移動できるようにしました．
 また，解像度を64x64ピクセルに下げることで，スムーズに移動できるようにしています．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot02.gif" width="128">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot02.gif" width="256">
 
 以上
