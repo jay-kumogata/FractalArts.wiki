@@ -321,4 +321,10 @@ GameBoy風に，「Gray-Scottモデル」の「さまよえる泡(Wondering Bubb
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules08.gif)
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules09.gif)
 
+### 2023-11-18
+
+続きです．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules10.gif)
+
 以上
