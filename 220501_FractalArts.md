@@ -323,7 +323,7 @@ GameBoy風に，「Gray-Scottモデル」の「さまよえる泡(Wondering Bubb
 
 ### 2023-11-18
 
-続きです．
+続きです．美術館で，同じモチーフで色違いとかがよくあります．私みたいな素人には，よく分からなかったが，あれも，いろいろな色を試している間に，沢山できてしまうのだろうと想像します．自分も同じことをしていると，なんか納得してしまいます．
 
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules10.gif)
 
