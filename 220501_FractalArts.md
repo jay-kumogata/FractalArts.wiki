@@ -8,7 +8,7 @@ Alan Turingという数学者がいます．
 とある偏微分方程式を数値的に解くと，自然界で見られる模様が現れるというものです(産業的な応用は現時点では不明です)．
 [Python実装](https://ipython-books.github.io/124-simulating-a-partial-differential-equation-reaction-diffusion-systems-and-turing-patterns/)があるので，練習も兼ねて，Pyxelで表示させてみました．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/turing/screenshots/turing01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/turing/screenshots/turing01.gif" width="256" />
 
 最初はランダムな状態から開始されています．
 時間が経過していくと，島ができてくるのが分かります．
@@ -32,8 +32,8 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 その時には，「FitzHugh-Nagumoモデル」を利用したのですが，「Gray-Scottモデル」という方程式系のデモも作ってみました．
 デモの途中で，「ミャクミャク様」のようなパターンも現れます．少し気持ちが悪いです．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_spots01.gif" width="256">
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_spots02.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_spots01.gif" width="256" />
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_spots02.gif" width="256" />
 
 なお，書籍「作って動かすALife - 実装を通した人工生命モデル理論入門」の[サンプルコード](https://github.com/alifelab/alife_book_src/tree/master/chap02)を参考にさせていただきました．
 
@@ -43,20 +43,20 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 初期条件でバクテリアVと餌Uを配置して，時間経過でバクテリアVがどう増えてくかと考えると分かりやすいかも（本当かな）．
 これは「さまよえる泡（Wandering Bubbles）」という名称みたいです．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules01.gif" width="256" />
 
 ### 2022-08-27
 
 今週も「Gray-Scottモデル」で少し遊んでました．天気予報の降水量のヒートマップを参考にして，少しパレットを変更してみました．与える初期条件も，縞模様（stripe）という名称のものに変更しています．脳味噌みたいなパターンが現れて，これはこれで気持ちが悪いです．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_stripe01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_stripe01.gif" width="256" />
 
 ### 2022-09-03
 
 「Gray-Scottモデル」に与える初期条件を変えると，現れるパターンも変わってきます．これは「波模様（waves）」という名称みたいです．
 マンデルブロも作ったのですが，動きがなくて面白味がないです．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_waves01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_waves01.gif" width="256" />
 
 ### 2022-09-11
 
@@ -65,7 +65,7 @@ Turing Patternsを表示するには，いろいろなモデルがあるよう�
 大昔に博物館で観たCGデモをイメージしてみましたが，少し違う気がします．
 Pyxel 1.7.0を利用しています．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot01.gif" width="256" />
 
 ### 2022-12-04
 
@@ -119,11 +119,11 @@ BZ反応は，薬品を混ぜることで現実世界に現れるらしいので
 
 国立科学博物館のディスカバリートークで紹介されたベロウソフ・ジャボチンスキー反応について，Processing実装[3]を発見したので，Pyxel/Pythonに移植してみました．α=1.2，β=γ=1.0での結果です．一旦模様が消えて，円形の模様が現れる様子が分かります．
 
-<img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/bzr/screenshots/bzr01.gif" width="256">
+<img src="https://github.com/jay-kumogata/LifeMathematics/blob/main/pyxel/bzr/screenshots/bzr01.gif" width="256" />
 
 さらに時間が経過すると，模様が安定する様子が分かります．一旦安定すると同じ模様が現れますが，現実のBZ反応では，薬品が消費されて反応は停止するそうです．なお，反応パラメータα，β，γについては，Qiitaの記事[1]を参考にさせていただきました．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/bzr/screenshots/bzr02.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/bzr/screenshots/bzr02.gif" width="256" />
 
 ### 2023-01-09
 
@@ -131,7 +131,7 @@ BZ反応について，茨城県の女子高生が書いた論文が，米国の
 10年以上前の[記事](https://www.chem-station.com/blog/2011/11/post-314.html)ですが，茨城県の女子高生恐るべしです．
 さらに時間を経過させても，同じ模様しか現れません．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/bzr/screenshots/bzr03.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/bzr/screenshots/bzr03.gif" width="256" />
 
 ### 2023-01-20
 
@@ -144,19 +144,19 @@ BZ反応について，茨城県の女子高生が書いた論文が，米国の
 
 量子アニーリングには欠かせないイジングモデルをピクセルアートにしてみました．2値だと地味なので，4近傍の値と同じセル数を利用して，9値で表現しています．最初は，まだ混沌とした状態です．「おいも貴婦人ブログ」さんの[記事](https://oimokihujin.hatenablog.com/entry/2015/10/30/180435)を参考にしました．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/ising/screenshots/ising01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/ising/screenshots/ising01.gif" width="256" />
 
 ### 2023-01-25
 
 イジングモデルの続きです．時間が経過して，紺色(スピン: -1)と橙色(スピン: 1)の領域に分離していく様子が分かります．量子アニーリングについては，加州のD-WAVE社が有名ですが，国内企業(例: 東芝の[シミュレーテッド分岐マシン](https://www.jstage.jst.go.jp/article/vss/63/3/63_20180508/_pdf)等)も研究開発は続けているようです．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/ising/screenshots/ising02.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/ising/screenshots/ising02.gif" width="256" />
 
 ### 2023-01-28
 
 イジングモデルの続きです．さらに時間が経過して，紺色(スピン: -1)と橙色(スピン: 1)の領域に完全に分離されています．各セルの近傍では，ほぼスピンが揃った状態です．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/ising/screenshots/ising03.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/ising/screenshots/ising03.gif" width="256" />
 
 ### 2023-02-11
 
@@ -170,7 +170,7 @@ Pyxelライブラリで表示してみました．
 いわゆるコッホ曲線です．
 morikomorou’s blogの[記事](https://mori-memo.hateblo.jp/entry/2022/02/05/172505)を参考にさせていただきました．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/koch/screenshots/koch01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/koch/screenshots/koch01.gif" width="256" />
 
 ### 2023-03-12
 
@@ -179,7 +179,7 @@ morikomorou’s blogの[記事](https://mori-memo.hateblo.jp/entry/2022/02/05/17
 金平糖をイメージした色使いにしてみました．
 色には数学的な意味はありません．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mira/screenshots/mira01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mira/screenshots/mira01.gif" width="256" />
 
 ### 2023-04-05
 
@@ -202,7 +202,7 @@ SkyBerron氏の[Altered Toroid](https://twitter.com/SkyBerron/status/15882933990
 PICO-8とLuaについて，私の知識が不足しており，別物になってしまいました．
 お蔵入りしていたのですが，これはこれで面白いので公開します．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/toroid/screenshots/toroid01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/toroid/screenshots/toroid01.gif" width="256" />
 
 ### 2023-04-08
 
@@ -220,7 +220,7 @@ PICO-8とLuaについて，私の知識が不足しており，別物になっ�
 SkyBerron氏の[Lorenz system](https://twitter.com/SkyBerron/status/1586638426887098371)をPyxelに写経してみました．
 有名なローレンツアトラクタです．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/lorenz/screenshots/lorenz01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/lorenz/screenshots/lorenz01.gif" width="256" />
 
 ### 2023-04-12
 
@@ -284,7 +284,7 @@ $y' = y$<br>
 SkyBerron氏の[Looking inside the singularity](https://twitter.com/SkyBerron/status/1583329400598077440)をPyxelに写経してみました．
 特異点(Singularity)の内部を覗いた様子とのこと．ウルトラセブンのオープニングではないようです．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/singularity/screenshots/singularity01.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/singularity/screenshots/singularity01.gif" width="256" />
 
 ### 2023-08-19
 
@@ -292,19 +292,19 @@ SkyBerron氏の[Looking inside the singularity](https://twitter.com/SkyBerron/st
 過去に紹介した「Gray-Scottモデル」の「さまよえる泡（wandering bubbles）」に実装していました．
 ただ，さほど印象が変わらないことが判明しました．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules02.gif" width="256">
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules03.gif" width="256">
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules04.gif" width="256">
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules05.gif" width="256">
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules06.gif" width="256">
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules07.gif" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules02.gif" width="256" />
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules03.gif" width="256" />
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules04.gif" width="256" />
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules05.gif" width="256" />
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules06.gif" width="256" />
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules07.gif" width="256" />
 
 ### 2023-08-27
 
 結構有名なマンデルブロ集合です．
 Hiroyuki Inou氏の「[マンデルブロート集合とさまざまなジュリア集合](https://www.math.kyoto-u.ac.jp/~inou/opencampus/mandelbrot.pdf)」を参考にしました．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot03.png" width="256">
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/mandelbrot/screenshots/mandelbrot03.png" width="256" />
 
 ### 2023-09-02
 
