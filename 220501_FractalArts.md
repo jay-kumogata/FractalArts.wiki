@@ -327,4 +327,11 @@ GameBoy風に，「Gray-Scottモデル」の「さまよえる泡(Wondering Bubb
 
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules10.gif)
 
+### 2024-07-12
+
+SkyBerron氏の[Energy Flows in Swirls](https://twitter.com/SkyBerron/status/1582370900980080641)をPyxelに写経してみました．
+またもや別物になってしまい，お蔵入りしていたのですが，これはこれで面白いので公開します． 
+
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/energy/screenshots/energy01.gif" width=256 />
+
 以上
