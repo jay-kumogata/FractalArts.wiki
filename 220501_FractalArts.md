@@ -339,12 +339,19 @@ SkyBerron氏の[Energy Flows in Swirls](https://twitter.com/SkyBerron/status/158
 Pyxelでジュリア集合をPICO-8仕様(128x128ピクセル，16階調）で描画してみました．[Z][X]キーでズームイン/アウトができます．
 「Pythonではじめる数学の冒険」という書籍を参考にしました．ソースコードも公開しました．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/julia/screenshots/julia01.gif" width=256 />
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/julia/screenshots/julia01.gif)
 
 ### 2024-08-07
 
 Pyxel（64x64ピクセル，4階調）でジュリア集合を描画してみました．矢印キーでパラメータCを変えると，ジュリア集合の形状も変わります．「Pythonではじめる数学の冒険」という書籍を参考にしました．ソースコードも公開しました．
 
-<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/julia/screenshots/julia02.gif" width=256 />
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/julia/screenshots/julia02.gif)
+
+### 2024-08-12
+
+128x128ピクセル，4階調(ザナドゥ風)でジュリア集合を描画してみました．
+お盆前に，アルフォスのドットを置いていたので，それに触発されました．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/julia/screenshots/julia03.gif)
 
 以上
