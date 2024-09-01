@@ -363,4 +363,22 @@ Pyxel（64x64ピクセル，4階調）でジュリア集合を描画してみま
 
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/julia/screenshots/julia03.gif)
 
+### 2024-09-01
+
+試行錯誤の結果，13タイトルはブラウザ内で描画できるようになりました．
+
+- [bzr](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.bzr.bzr&packages=numpy)
+- [energy](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.energy.energy&packages=numpy)
+- [grayscott](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.grayscott.grayscott&packages=numpy)
+- [ising](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.ising.ising&packages=numpy)
+- [julia](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.julia.julia&packages=numpy)
+- [koch](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.koch.koch&packages=numpy)
+- [lorenz](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.lorenz.lorenz&packages=numpy)
+- [mandelbrot](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.mandelbrot.mandelbrot&packages=numpy)
+- [mira](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.mira.mira&packages=numpy)
+- [picotron](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.picotron.picotron&packages=numpy)
+- [singularity](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.singularity.singularity&packages=numpy)
+- [toroid](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.toroid.toroid&packages=numpy)
+- [turing](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.turing.turing&packages=numpy)
+
 以上
