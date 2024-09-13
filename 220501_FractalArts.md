@@ -381,4 +381,21 @@ Pyxel（64x64ピクセル，4階調）でジュリア集合を描画してみま
 - [toroid](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.toroid.toroid&packages=numpy)
 - [turing](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.turing.turing&packages=numpy)
 
+### 2024-09-09
+
+「ストレンジアトラクタ」の一種である「トーマスアトラクタ」を，Pyxelで描いてみました．
+GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.thomas.thomas)から，ブラウザでも動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/thomas/screenshots/thomas01.gif)
+
+トーマスアトラクタの常微分方程式は，以下で示されます．
+
+$\dfrac{dx}{dt} = sin(y) - bx$<br>
+$\dfrac{dy}{dt} = sin(z) - by$<br>
+$\dfrac{dz}{dt} = sin(x) - bz$<br>
+$where \ b \ is \ a \ constant.$<br>
+
+パラメータとしては，b = 0.208186，初期条件としては，x = 0，y = 1，z = 0，を与えています．
+
 以上
