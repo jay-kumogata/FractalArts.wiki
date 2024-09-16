@@ -415,4 +415,21 @@ $where \ a, \ b, \ c, \ d, \ and \ e \ are \ constants.$<br>
 
 パラメータとしては，a=3.0，b=2.7，c=1.7，d=2.0，e=9.0，初期条件としては，x = 0，y = 1，z = 0 を与えています．
 
+### 2024-09-12
+
+「ストレンジアトラクタ」の一種である「チェンアトラクタ」を，Pyxelで描いてみました．
+GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.chen.chen)から，ブラウザでも動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/chen/screenshots/chen01.gif)
+
+ダドラスアトラクタの常微分方程式は，以下で示されます．
+
+$\dfrac{dx}{dt} = ay - ax$<br>
+$\dfrac{dy}{dt} = (c - a)x - xz + cy$<br>
+$\dfrac{dz}{dt} = xy - bz$<br>
+$where \ a, \ b, \ and \ c \ are \ constants.$<br>
+
+パラメータとしては，a=5.0，b=-10.0，c=-0.38，初期条件としては，x = -0.1，y = 0.5，z = -0.6 を与えています．
+
 以上
