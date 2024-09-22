@@ -246,7 +246,7 @@ $\Delta y = \Delta t \ x(r - z) - \Delta t \ y$<br>
 $\Delta z = -\Delta t \ bz + \Delta t \ xy$<br>
 $where \ p = 10, \ r = 28, \ b = 8/3$<br>
 
-具他的なアルゴリズムを示します．
+具体的なアルゴリズムを示します．
 Pyxelのdraw()関数では，1フレーム分の画面を描画します．
 微小時間 $\Delta$ を繰り返し経過させ， $x,y,z$ を漸次的に変化させ，3次元空間に点描する処理を実行しています．
 
