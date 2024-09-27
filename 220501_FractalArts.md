@@ -423,7 +423,7 @@ GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
 
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/chen/screenshots/chen01.gif)
 
-ダドラスアトラクタの常微分方程式は，以下で示されます．
+チェンアトラクタの常微分方程式は，以下で示されます．
 
 $\dfrac{dx}{dt} = ay - ax$<br>
 $\dfrac{dy}{dt} = (c - a)x - xz + cy$<br>
