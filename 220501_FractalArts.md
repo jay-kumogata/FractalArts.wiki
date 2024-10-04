@@ -432,4 +432,21 @@ $where \ a, \ b, \ and \ c \ are \ constants.$<br>
 
 パラメータとしては，a=5.0，b=-10.0，c=-0.38，初期条件としては，x = -0.1，y = 0.5，z = -0.6 を与えています．
 
+### 2024-09-19
+
+「ストレンジアトラクタ」の一種である「ハルヴォルセンアトラクタ」を，Pyxelで描いてみました．
+GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.halvorsen.halvorsen)から，ブラウザでも動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/halvorsen/screenshots/halvorsen01.gif)
+
+ハルヴォルセンアトラクタの常微分方程式は，以下で示されます．
+
+$\dfrac{dx}{dt} = -ax - 4y - 4z - y^2$<br>
+$\dfrac{dy}{dt} = -ay - 4z - 4x - z^2$<br>
+$\dfrac{dz}{dt} = -az - 4x - 4y - x^2$<br>
+$where \ a \ is \ a \ constant.$<br>
+
+パラメータとしては，a=1.89，初期条件としては，x = -1.48，y = -1.51，z = 2.04 を与えています．
+
 以上
