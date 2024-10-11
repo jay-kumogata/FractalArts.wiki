@@ -449,4 +449,21 @@ $where \ a \ is \ a \ constant.$<br>
 
 パラメータとしては，a=1.89，初期条件としては，x = -1.48，y = -1.51，z = 2.04 を与えています．
 
+### 2024-09-20
+
+「ストレンジアトラクタ」の一種である「スプロットアトラクタ」を，Pyxelで描いてみました．
+GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.sprott.sprott)から，ブラウザでも動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/sprott/screenshots/sprott01.gif)
+
+スプロットアトラクタの常微分方程式は，以下で示されます．
+
+$\dfrac{dx}{dt} = y + ay + xz$<br>
+$\dfrac{dy}{dt} = 1 - bx^2+yz$<br>
+$\dfrac{dz}{dt} = x - x^2 - y^2$<br>
+$where \ a \ and \ b \ are \ constants.$<br>
+
+パラメータとしては，a=2.07, b=1.79，初期条件としては，x = 0.63，y = 0.47，z = -0.54 を与えています．
+
 以上
