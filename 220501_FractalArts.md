@@ -466,4 +466,12 @@ $where \ a \ and \ b \ are \ constants.$<br>
 
 パラメータとしては，a=2.07, b=1.79，初期条件としては，x = 0.63，y = 0.47，z = -0.54 を与えています．
 
+### 2024-11-02
+
+『昔のフォルダを整理していたら』シリーズの第5弾（その6）です．
+SkyBerron氏のEnergy Flows in Swirlsを，またPyxelで描いてみました．
+GameBoy仕様を意識して，128x128ピクセル，4色縛りにしています．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/energy/screenshots/energy03.gif)
+
 以上
