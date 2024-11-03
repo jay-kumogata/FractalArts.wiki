@@ -474,4 +474,10 @@ GameBoy仕様を意識して，128x128ピクセル，4色縛りにしていま�
 
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/energy/screenshots/energy03.gif)
 
+### 2024-11-03
+
+Pyxelで動作するEnergy Flows in Swirlsの
+[ソースリスト](https://github.com/jay-kumogata/FractalArts/tree/main/pyxel/energy)
+を公開しました．
+
 以上
