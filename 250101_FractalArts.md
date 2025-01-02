@@ -8,4 +8,21 @@ Githubの方には，ソースコードを公開しましたが，Xには投稿�
 
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/sprott/screenshots/sprott01.gif)
 
+### 2025-01-02
+
+「ストレンジアトラクタ」の一種である「レスラーアトラクタ」を，Pyxelで描いてみました．
+GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.rossler.rossler)から，ブラウザでも動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/rossler/screenshots/rossler01.gif)
+
+レスラーアトラクタの常微分方程式は，以下で示されます．
+
+$\dfrac{dx}{dt} = -(y + z)$<br>
+$\dfrac{dy}{dt} = x + ay$<br>
+$\dfrac{dz}{dt} = b + z(x - c)$<br>
+$where \ a, \ b \ and \ c \ are \ constants.$<br>
+
+パラメータとしては，a = 0.2, b = 0.2, c = 5.7，初期条件としては，x = 10.0，y = 0.00，z = 10.0 を与えています．
+
 以上
