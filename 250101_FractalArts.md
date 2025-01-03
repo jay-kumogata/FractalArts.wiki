@@ -25,4 +25,21 @@ $where \ a, \ b \ and \ c \ are \ constants.$<br>
 
 パラメータとしては，a = 0.2, b = 0.2, c = 5.7，初期条件としては，x = 10.0，y = 0.00，z = 10.0 を与えています．
 
+### 2025-01-03
+
+「ストレンジアトラクタ」の一種である「フォーウィングアトラクタ」を，Pyxelで描いてみました．
+GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.fourwing.fourwing)から，ブラウザでも動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/fourwing/screenshots/fourwing01.gif)
+
+フォーウィングアトラクタの常微分方程式は，以下で示されます．
+
+$\dfrac{dx}{dt} = ax + yz$<br>
+$\dfrac{dy}{dt} = bx + cy - xz$<br>
+$\dfrac{dz}{dt} = -z - xy$<br>
+$where \ a, \ b \ and \ c \ are \ constants.$<br>
+
+パラメータとしては，a = 0.2, b = 0.01, c = -0.4，初期条件としては，x = 1.3, y = -0.18, z = 0.01 を与えています．
+
 以上
