@@ -44,13 +44,13 @@ $where \ a, \ b \ and \ c \ are \ constants.$<br>
 
 ### 2025-01-11
 
-「ストレンジアトラクタ」の一種である「スリースクロールアトラクタ」を，Pyxelで描いてみました．
+「ストレンジアトラクタ」の一種である「TSUCS(Three-Scroll Unified Chaotic System)アトラクタ」を，Pyxelで描いてみました．
 GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
 [リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.threescroll.threescroll)から，ブラウザでも動かせます．
 
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/threescroll/screenshots/threescroll01.gif)
 
-スリースクロールアトラクタの常微分方程式は，以下で示されます．
+TSUCS(Three-Scroll Unified Chaotic System)アトラクタの常微分方程式は，以下で示されます．
 
 $\dfrac{dx}{dt} = a ( y - x ) + dxz$<br>
 $\dfrac{dy}{dt} = bx - xz + fy$<br>
