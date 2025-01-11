@@ -42,4 +42,21 @@ $where \ a, \ b \ and \ c \ are \ constants.$<br>
 
 パラメータとしては，a = 0.2, b = 0.01, c = -0.4，初期条件としては，x = 1.3, y = -0.18, z = 0.01 を与えています．
 
+### 2025-01-11
+
+「ストレンジアトラクタ」の一種である「スリースクロールアトラクタ」を，Pyxelで描いてみました．
+GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.threescroll.threescroll)から，ブラウザでも動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/threescroll/screenshots/threescroll01.gif)
+
+スリースクロールアトラクタの常微分方程式は，以下で示されます．
+
+$\dfrac{dx}{dt} = a ( y - x ) + dxz$<br>
+$\dfrac{dy}{dt} = bx - xz + fy$<br>
+$\dfrac{dz}{dt} = cz + xy - ex^2$<br>
+$where \ a, \ b, \ c, \ d, \ e \ and \ f \ are \ constants.$<br>
+
+パラメータとしては，a = 32.48, b = 45.84, c = 1.18, d = 0.13, e = 0.57, f = 14.7，初期条件としては，x = -0.29, y = -0.25, z = -0.59 を与えています．
+
 以上
