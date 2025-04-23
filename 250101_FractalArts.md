@@ -67,4 +67,12 @@ GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
 
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/boids/screenshots/boids01.gif)
 
+### 2025-04-20
+
+SnowEsamosc氏作の「円の喧伝」のコードを，Grok3(beta)に食わせて，Pyxel/Pythonに変換してみました．
+Grok君，Processingも読めるのですね．Processingのnoise()は，簡易Perlin法で模擬しています．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.circle.circle)から，ブラウザでも動かせます．
+
+<img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/circle/screenshots/circle01.gif" width="250" />
+
 以上
