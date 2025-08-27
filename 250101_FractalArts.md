@@ -75,4 +75,9 @@ Grok君，Processingも読めるのですね．Processingのnoise()は，簡易P
 
 <img src="https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/circle/screenshots/circle01.gif" width="250" />
 
+### 2025-04-24
+
+Grok君の変換シリーズです．
+少し前に，「円の喧伝」というProcessingデモを，Grok君で移植しました．
+
 以上
