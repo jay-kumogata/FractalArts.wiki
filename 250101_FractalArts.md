@@ -80,4 +80,14 @@ Grok君，Processingも読めるのですね．Processingのnoise()は，簡易P
 Grok君の変換シリーズです．
 少し前に，「円の喧伝」というProcessingデモを，Grok君で移植しました．
 
+### 2025-10-19
+
+お彼岸の頃に，大昔に秋葉原のマイコンショップでデモしていた「ワイヤーフレーム」を想い出しました．
+「[回転行列を使った3次元点群の回転](https://tech-deliberate-jiro.com/pcl-rot/)」という記事を見つけたので，Pyxelで表示させてみました．
+立方体が回転するだけです．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.box.box&packages=numpy)から動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/box/screenshots/box01.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/box/screenshots/box02.gif)
+
 以上
