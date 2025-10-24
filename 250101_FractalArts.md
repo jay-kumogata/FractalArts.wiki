@@ -90,4 +90,8 @@ Grok君の変換シリーズです．
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/box/screenshots/box01.gif)
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/box/screenshots/box02.gif)
 
+### 2025-10-22
+
+[Clifford Attractor](https://x.com/jshguo/status/1980546634259038538)で遊んでみたけど，少し面白い．
+
 以上
