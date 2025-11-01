@@ -94,4 +94,14 @@ Grok君の変換シリーズです．
 
 [Clifford Attractor](https://x.com/jshguo/status/1980546634259038538)で遊んでみたけど，少し面白い．
 
+### 2025-11-01
+
+晩秋の頃に，「ストレンジアトラクタ」の一種である「クリフォードアトラクタ」を，Pyxel/Pythonで描きました．Githubの方には，ソースコードを公開しましたが，Xには投稿していませんでした．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.clifford.clifford&packages=numpy)から，ブラウザでも動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/clifford/screenshots/clifford01.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/clifford/screenshots/clifford02.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/clifford/screenshots/clifford03.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/clifford/screenshots/clifford04.gif)
+
 以上
