@@ -104,4 +104,12 @@ Grok君の変換シリーズです．
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/clifford/screenshots/clifford03.gif)
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/clifford/screenshots/clifford04.gif)
 
+クリフォードアトラクタの常微分方程式は，以下で示されます．
+
+$x_{n+1}=sin(ay_{n})+c \cdot cos(ax_{n})$<br>
+$y_{n+1}=sin(bx_{n})+d \cdot cos(by_{n})$<br>
+$where \ a, \ b, \ c \ and \ d \ are \ constants.$<br>
+
+パラメータとしては，a = -1.4, b = 1.6, c = 1.0, d = 0.7，初期条件としては，x = 0.0，y = 0.00，z = 0.0 を与えています．
+
 以上
