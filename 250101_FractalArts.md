@@ -80,6 +80,10 @@ Grok君，Processingも読めるのですね．Processingのnoise()は，簡易P
 Grok君の変換シリーズです．
 少し前に，「円の喧伝」というProcessingデモを，Grok君で移植しました．
 
+### 2025-10-18
+
+ちょっと駄目だったので，もう一度やり直します．
+
 ### 2025-10-19
 
 お彼岸の頃に，大昔に秋葉原のマイコンショップでデモしていた「ワイヤーフレーム」を想い出しました．
@@ -111,5 +115,12 @@ $y_{n+1}=sin(bx_{n})+d \cdot cos(by_{n})$<br>
 $where \ a, \ b, \ c \ and \ d \ are \ constants.$<br>
 
 パラメータとしては，a = -1.4, b = 1.6, c = 1.0, d = 0.7，初期条件としては，x = 0.0，y = 0.00，z = 0.0 を与えています．
+
+### 2025-11-08
+
+過去に描いた「トーマスアトラクタ」を，X軸/Y軸/Z軸で回転できるようにしてみました．ちなみに，「トーマスアトラクタ」は，ベルギーの科学者である René Thomas 氏により，1999年に提案されています．[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.thomas.thomas&packages=numpy)から，ブラウザでも動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/thomas/screenshots/thomas02.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/thomas/screenshots/thomas03.gif)
 
 以上
