@@ -125,7 +125,7 @@ $where \ a, \ b, \ c \ and \ d \ are \ constants.$<br>
 
 ### 2025-11-20
 
-昨日，どうしてもうまく描けなかったAizawa Attractorが描けるようになりました．
+昨日，どうしてもうまく描けなかった[Aizawa Attractor](https://x.com/abakcus/status/1992083983732207671)が描けるようになりました．
 数式が間違ってたのかもしれません．特に見栄えはしないけど，そのうち出そうと思います．
 
 以上
