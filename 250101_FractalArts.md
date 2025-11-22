@@ -123,4 +123,9 @@ $where \ a, \ b, \ c \ and \ d \ are \ constants.$<br>
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/thomas/screenshots/thomas02.gif)
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/thomas/screenshots/thomas03.gif)
 
+### 2025-11-20
+
+昨日，どうしてもうまく描けなかったAizawa Attractorが描けるようになりました．
+数式が間違ってたのかもしれません．特に見栄えはしないけど，そのうち出そうと思います．
+
 以上
