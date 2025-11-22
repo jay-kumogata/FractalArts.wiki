@@ -128,4 +128,21 @@ $where \ a, \ b, \ c \ and \ d \ are \ constants.$<br>
 昨日，どうしてもうまく描けなかった[Aizawa Attractor](https://x.com/abakcus/status/1992083983732207671)が描けるようになりました．
 数式が間違ってたのかもしれません．特に見栄えはしないけど，そのうち出そうと思います．
 
+### 2025-11-22
+
+「ストレンジアトラクタ」の一種である「アイザワアトラクタ」を，Pyxelで描いてみました．
+GameBoy仕様を意識して，144x144ピクセル，4色縛りです．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.aizawa.aizawa)から，ブラウザでも動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/aizawa/screenshots/aizawa01.gif)
+
+アイザワアトラクタの常微分方程式は，以下で示されます．
+
+$\dfrac{dx}{dt} = ( z - b ) x - dy$<br>
+$\dfrac{dy}{dt} = dx + (z - b) y$<br>
+$\dfrac{dz}{dt} = c + az - \frac{z^3}{3} - (x^2+y^2)(1+ez)+fzx^3$<br>
+$where \ a, \ b, \ c, \ d, \ e \ and \ f \ are \ constants.$<br>
+
+パラメータとしては，a = 0.95, b = 0.7, c = 0.6, d = 3.5, e = 0.25, f = 0.1，初期条件としては，x = 0.1, y = 1.00, z = 0.01 を与えています．
+
 以上
