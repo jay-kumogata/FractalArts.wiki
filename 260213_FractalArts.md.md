@@ -5,6 +5,4 @@
 昨年，アイザワアトラクタを描いて，3次元のストレンジアトラクタは，ほぼコンプリートになりました．
 アイザワアトラクトの「アイザワ」の由来は，定説がなく，早稲田大学の相澤洋二先生の名にちなむ説が有力らしいです．
 
-![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/aizawa/screenshots/aizawa01.gif)
-
 以上
