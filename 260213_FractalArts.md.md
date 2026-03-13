@@ -5,4 +5,11 @@
 昨年，アイザワアトラクタを描いて，3次元のストレンジアトラクタは，ほぼコンプリートになりました．
 アイザワアトラクトの「アイザワ」の由来は，定説がなく，早稲田大学の相澤洋二先生の名にちなむ説が有力らしいです．
 
+
+### 2026-03-13
+
+去年，大阪万博に行った時に，GrayScottモデルのミャクミャクバージョンを作りました．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/grayscott/screenshots/grayscott_wanderingbubbules11.gif)
+
 以上
