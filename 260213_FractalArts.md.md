@@ -14,7 +14,7 @@
 
 ### 2026-04-11
 
-早春の頃に，「ストレンジアトラクタ」の一種である「シモーヌアトラクタ」を，Pyxel/Pythonで描きました．
+晩春の頃に，「ストレンジアトラクタ」の一種である「シモーヌ・アトラクタ」を，Pyxel/Pythonで描きました．
 Githubの方には，ソースコードを公開しましたが，Xには投稿していませんでした．
 [リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.simone.simone&packages=numpy)から，ブラウザでも動かせます．
 
