@@ -30,4 +30,13 @@ $where \ a \ and \ b \ are \ constants.$<br>
 
 パラメータとしては，a = 0.54, b = 1.21，初期条件としては，x = 0.0，y = 0.0，z = 0.0 を与えています．
 
+### 2026-04-18
+
+「[Pythonで正１２面体描画](https://note.com/xenonex_88/n/n281b735737da)」という記事を見つけたので，Pyxelで表示させてみました．
+正十二面体が回転するだけです．
+[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.dodeca.dodeca&packages=numpy)から動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/dodeca/screenshots/dodeca01.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/dodeca/screenshots/dodeca02.gif)
+
 以上
