@@ -39,4 +39,9 @@ $where \ a \ and \ b \ are \ constants.$<br>
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/dodeca/screenshots/dodeca01.gif)
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/dodeca/screenshots/dodeca02.gif)
 
+### 2026-05-31
+
+フラクタル芸術の[作品リスト](https://github.com/jay-kumogata/FractalArts)を整理しました．
+①セルオートマトン(Cellular Automaton)，②フラクタル(Fractal)，③ストレンジアトラクタ(Strange Attractor)，④その他(Miscellaneous)の4種類に分類しました．
+
 以上
