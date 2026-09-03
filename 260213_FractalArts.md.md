@@ -34,7 +34,7 @@ $where \ a \ and \ b \ are \ constants.$<br>
 
 「[Pythonで正１２面体描画](https://note.com/xenonex_88/n/n281b735737da)」という記事を見つけたので，Pyxelで表示させてみました．
 正十二面体が回転するだけです．
-[リンク](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.dodeca.dodeca&packages=numpy)から動かせます．
+[ここ](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.dodeca.dodeca&packages=numpy)から動かせます．
 
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/dodeca/screenshots/dodeca01.gif)
 ![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/dodeca/screenshots/dodeca02.gif)
@@ -43,5 +43,13 @@ $where \ a \ and \ b \ are \ constants.$<br>
 
 フラクタル芸術の[作品リスト](https://github.com/jay-kumogata/FractalArts)を整理しました．
 ①セルオートマトン(Cellular Automaton)，②フラクタル(Fractal)，③ストレンジアトラクタ(Strange Attractor)，④その他(Miscellaneous)の4種類に分類しました．
+
+### 2026-09-02
+
+球体が回転するだけです．
+[ここ](https://kitao.github.io/pyxel/wasm/launcher/?run=jay-kumogata.FractalArts.pyxel.sphere.sphere&packages=numpy)から動かせます．
+
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/sphere/screenshots/sphere01.gif)
+![](https://github.com/jay-kumogata/FractalArts/blob/main/pyxel/sphere/screenshots/sphere02.gif)
 
 以上
